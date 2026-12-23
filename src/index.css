@@ -1,0 +1,12 @@
+@import "tailwindcss";
+/* Seyès-ruled copy paper with the examiner's red margin */
+:root { color-scheme: dark; }
+body { background: #12162b; color: #ecebf3; font: 1.05rem/1.7 "Iowan Old Style", "Noto Serif", "Noto Naskh Arabic", Georgia, serif; }
+@layer components {
+  .btn { @apply min-h-11 rounded-md border border-[#6f78b8] px-3 font-sans text-sm disabled:opacity-40; }
+  .card { @apply rounded-md bg-[#1a2040] p-3; }
+  .field { @apply w-full rounded-md border border-[#38406e] bg-[#1a2040] p-3; }
+  .paper, textarea.field { line-height: 2rem; padding: 0 .9rem; border-left: 2px solid #e0566b; background: repeating-linear-gradient(transparent 0 calc(2rem - 1px), #38406e calc(2rem - 1px) 2rem) local, #1a2040; }
+  .sheet { @apply fixed inset-x-0 bottom-0 z-10 max-h-[75vh] space-y-3 overflow-y-auto rounded-t-2xl border-t border-[#6f78b8] bg-[#232a52] p-4 pb-8 md:inset-y-0 md:left-auto md:max-h-none md:w-96 md:rounded-none; }
+  mark { background: none; color: inherit; text-decoration: underline wavy #ff6b7d; }
+}
